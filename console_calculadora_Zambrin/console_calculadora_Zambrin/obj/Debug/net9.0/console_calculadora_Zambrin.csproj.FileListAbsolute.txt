@@ -1,0 +1,14 @@
+C:\Users\mateu\source\repos\console_calculadora_Zambrin\console_calculadora_Zambrin\bin\Debug\net9.0\console_calculadora_Zambrin.exe
+C:\Users\mateu\source\repos\console_calculadora_Zambrin\console_calculadora_Zambrin\bin\Debug\net9.0\console_calculadora_Zambrin.deps.json
+C:\Users\mateu\source\repos\console_calculadora_Zambrin\console_calculadora_Zambrin\bin\Debug\net9.0\console_calculadora_Zambrin.runtimeconfig.json
+C:\Users\mateu\source\repos\console_calculadora_Zambrin\console_calculadora_Zambrin\bin\Debug\net9.0\console_calculadora_Zambrin.dll
+C:\Users\mateu\source\repos\console_calculadora_Zambrin\console_calculadora_Zambrin\bin\Debug\net9.0\console_calculadora_Zambrin.pdb
+C:\Users\mateu\source\repos\console_calculadora_Zambrin\console_calculadora_Zambrin\obj\Debug\net9.0\console_calculadora_Zambrin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mateu\source\repos\console_calculadora_Zambrin\console_calculadora_Zambrin\obj\Debug\net9.0\console_calculadora_Zambrin.AssemblyInfoInputs.cache
+C:\Users\mateu\source\repos\console_calculadora_Zambrin\console_calculadora_Zambrin\obj\Debug\net9.0\console_calculadora_Zambrin.AssemblyInfo.cs
+C:\Users\mateu\source\repos\console_calculadora_Zambrin\console_calculadora_Zambrin\obj\Debug\net9.0\console_calculadora_Zambrin.csproj.CoreCompileInputs.cache
+C:\Users\mateu\source\repos\console_calculadora_Zambrin\console_calculadora_Zambrin\obj\Debug\net9.0\console_calculadora_Zambrin.dll
+C:\Users\mateu\source\repos\console_calculadora_Zambrin\console_calculadora_Zambrin\obj\Debug\net9.0\refint\console_calculadora_Zambrin.dll
+C:\Users\mateu\source\repos\console_calculadora_Zambrin\console_calculadora_Zambrin\obj\Debug\net9.0\console_calculadora_Zambrin.pdb
+C:\Users\mateu\source\repos\console_calculadora_Zambrin\console_calculadora_Zambrin\obj\Debug\net9.0\console_calculadora_Zambrin.genruntimeconfig.cache
+C:\Users\mateu\source\repos\console_calculadora_Zambrin\console_calculadora_Zambrin\obj\Debug\net9.0\ref\console_calculadora_Zambrin.dll
